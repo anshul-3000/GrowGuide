@@ -6,7 +6,7 @@ GrowGuide is a modern, AI-powered online learning platform where users can creat
 
 ## 🚀 Live Demo
 
-Check out the live site: [https://growguide-eight.vercel.app/](https://growguide-eight.vercel.app/)
+Check out the live site: [https://growguide-eight.vercel.app/](https://grow-guide.vercel.app/)
 
 ## 🎯 Project Goal
 
